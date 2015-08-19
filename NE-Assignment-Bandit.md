@@ -332,6 +332,7 @@ ls
 UoMYTrfrBFHyQXmg6gzctqAwOmw1IohZ
 
 24 > 25
+
 bandit24@bandit.labs.overthewire.org
 nc localhost 30002
 vim new.sh
@@ -364,6 +365,7 @@ PIN is 5669
 Correct! The password of user bandit25 is uNG9O58gUE7snukf3bvZ0rxhtnjzSGzG
 
 25 > 26
+
 ssh -i ~/ bandit26@localhost
 grep bandit26 /etc/passwd
 "bandit26:x:11026:11026:bandit level 26:/home/bandit26:/usr/bin/showtext"
